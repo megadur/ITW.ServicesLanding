@@ -25,6 +25,14 @@
 
 .contact-info, .social-links {
     text-align: left;
+    max-width: 460px;
+}
+
+.phone-note, .region-note {
+    font-size: 0.9rem;
+    opacity: 0.88;
+    margin-top: 0.6rem;
+    line-height: 1.45;
 }
 
 .contact-info h3, .social-links h3 {

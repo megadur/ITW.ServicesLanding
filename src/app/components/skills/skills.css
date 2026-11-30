@@ -6,8 +6,15 @@
 
 .skills h2 {
     color: var(--secondary-color);
-    margin-bottom: 3rem;
+    margin-bottom: 0.75rem;
     font-size: 2rem;
+}
+
+.skills-intro {
+    color: #555;
+    max-width: 720px;
+    margin: 0 auto 2.5rem;
+    font-size: 1.05rem;
 }
 
 .skills-grid {

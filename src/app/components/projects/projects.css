@@ -28,6 +28,19 @@
     box-shadow: 0 2px 4px rgba(0,0,0,0.1);
 }
 
+.featured-project {
+    border-left-width: 6px;
+    border-left-color: var(--secondary-color);
+    box-shadow: 0 4px 12px rgba(0, 95, 122, 0.12);
+}
+
+.sub-heading {
+    margin-top: 1.5rem;
+    color: var(--secondary-color);
+    font-size: 1.35rem;
+    text-align: center;
+}
+
 .project-item h3 {
     margin-bottom: 0.5rem;
     color: var(--text-color);
